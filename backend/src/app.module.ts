@@ -20,6 +20,7 @@ import { Asset } from './assets/entities/assest.entity';
 import { Supplier } from './suppliers/entities/supplier.entity';
 import { QrBarcodeModule } from './qr-barcode/qr-barcode.module';
 import { VendorContractsModule } from './vendor-contracts/vendor-contracts.module';
+import { WebhooksModule } from './webhooks/webhooks.module';
 
 @Module({
   imports: [
@@ -58,6 +59,7 @@ import { VendorContractsModule } from './vendor-contracts/vendor-contracts.modul
     ReportingModule,
     QrBarcodeModule,
     VendorContractsModule,
+    WebhooksModule,
   ],
   controllers: [AppController],
   providers: [AppService],
